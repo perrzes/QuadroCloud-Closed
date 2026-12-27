@@ -1,0 +1,12 @@
+software: folia
+version: latest
+minClientVersion: "1.19.4"
+memory: 4096
+persistent: true
+maxPlayers: 100
+scaling:
+  min: 1
+  max: 1
+properties:
+  view-distance: "10"
+  simulation-distance: "6"

@@ -1,0 +1,16 @@
+name: QuadroGuard
+version: "1.0.0"
+main: de.perrzes.quadrocloud.guard.QuadroGuardPlugin
+description: QuadroCloud server protection
+api-version: "1.21"
+folia-supported: true
+load: STARTUP
+commands:
+  quadroguard:
+    description: Shows what QuadroGuard blocked
+    permission: quadroguard.command
+permissions:
+  quadroguard.command:
+    default: op
+  quadroguard.bypass:
+    default: false

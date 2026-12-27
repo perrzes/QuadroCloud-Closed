@@ -1,0 +1,18 @@
+software: folia
+version: latest
+minClientVersion: "1.19.4"
+memory: 1024
+lobby: true
+priority: 5
+maxPlayers: 100
+scaling:
+  min: 1
+  max: 3
+  spare: 0
+  startAtPercent: 75
+  stopIdleSeconds: 300
+properties:
+  level-type: "minecraft:flat"
+  generate-structures: "false"
+  view-distance: "6"
+  simulation-distance: "4"

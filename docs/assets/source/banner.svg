@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <defs>
+    <clipPath id="cloud">
+      <circle cx="118" cy="62" r="50"/>
+      <circle cx="62" cy="88" r="36"/>
+      <circle cx="150" cy="92" r="32"/>
+      <rect x="62" y="84" width="88" height="40"/>
+    </clipPath>
+    <mask id="cross" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="140">
+      <rect width="200" height="140" fill="#FFFFFF"/>
+      <rect x="92.5" y="0" width="7" height="140" fill="#000000"/>
+      <rect x="0" y="78.5" width="200" height="7" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <rect width="1280" height="300" rx="14" fill="#121317"/>
+
+  <g transform="translate(192 68) scale(1.2)">
+    <g mask="url(#cross)">
+      <g clip-path="url(#cloud)">
+        <rect x="0" y="0" width="96" height="82" fill="#FFB347"/>
+        <rect x="96" y="0" width="104" height="82" fill="#FF9124"/>
+        <rect x="0" y="82" width="96" height="58" fill="#FF7A1A"/>
+        <rect x="96" y="82" width="104" height="58" fill="#E8590C"/>
+      </g>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI Variable Display','Segoe UI',Arial,sans-serif">
+    <text x="452" y="170" font-size="104" font-weight="700" letter-spacing="-2"><tspan fill="#FF7A1A">Quadro</tspan><tspan fill="#F4F4F5">Cloud</tspan></text>
+    <text x="458" y="214" font-size="25" fill="#8E929E">Minecraft cloud for Velocity, Folia and Paper</text>
+  </g>
+</svg>

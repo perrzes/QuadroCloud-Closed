@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8E929E"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="440" rx="14" fill="#121317"/>
+  <rect x="552" y="32" width="696" height="376" rx="10" fill="none" stroke="#4A4E5A" stroke-dasharray="6 6"/>
+
+  <g stroke="#8E929E" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+    <path d="M216 119H258V150H296"/>
+    <path d="M216 211H258V180H296"/>
+    <path d="M488 165H592"/>
+    <path d="M784 150H860V102H936"/>
+    <path d="M784 165H936"/>
+    <path d="M784 180H860V228H936"/>
+  </g>
+  <g stroke="#8E929E" stroke-width="1.6" fill="none" stroke-dasharray="4 5">
+    <path d="M688 308V216" marker-end="url(#arrow)"/>
+    <path d="M784 342H936" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M1072 308V262" marker-end="url(#arrow)"/>
+  </g>
+
+  <g fill="#1A1C22" stroke="#333640">
+    <rect x="40" y="88" width="176" height="62" rx="8"/>
+    <rect x="40" y="180" width="176" height="62" rx="8"/>
+    <rect x="592" y="120" width="192" height="92" rx="8"/>
+    <rect x="936" y="76" width="272" height="52" rx="8"/>
+    <rect x="936" y="139" width="272" height="52" rx="8"/>
+    <rect x="936" y="202" width="272" height="52" rx="8"/>
+    <rect x="592" y="308" width="192" height="68" rx="8"/>
+    <rect x="936" y="308" width="272" height="68" rx="8"/>
+  </g>
+  <rect x="296" y="117" width="192" height="98" rx="8" fill="#1A1C22" stroke="#FF7A1A" stroke-width="2"/>
+
+  <g font-family="'Segoe UI Variable Text','Segoe UI',Arial,sans-serif" text-anchor="middle">
+    <g font-size="17" font-weight="600" fill="#ECEDEF">
+      <text x="128" y="115">Java</text>
+      <text x="128" y="207">Bedrock</text>
+      <text x="392" y="156" fill="#FF9A47">Edge</text>
+      <text x="688" y="159">Velocity</text>
+      <text x="1072" y="108">lobby-1</text>
+      <text x="1072" y="171">survival-1</text>
+      <text x="1072" y="234">…</text>
+      <text x="688" y="337">Controller</text>
+      <text x="1072" y="337">Node</text>
+    </g>
+    <g font-size="13.500" fill="#8E929E">
+      <text x="128" y="136">TCP 25565</text>
+      <text x="128" y="228">port 19132</text>
+      <text x="392" y="180">rate limits, bot filter</text>
+      <text x="392" y="200">only public ports</text>
+      <text x="688" y="182">+ Geyser</text>
+      <text x="688" y="360">console, database</text>
+      <text x="1072" y="360">starts and watches the servers</text>
+    </g>
+    <text x="566" y="56" font-size="13" fill="#8E929E" text-anchor="start">internal</text>
+  </g>
+</svg>

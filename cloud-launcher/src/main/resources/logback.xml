@@ -1,0 +1,21 @@
+<configuration>
+    <appender name="terminal" class="de.perrzes.quadrocloud.launcher.logging.TerminalLogAppender"/>
+    <appender name="file" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${quadrocloud.home:-.}/logs/cloud.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>${quadrocloud.home:-.}/logs/cloud-%d{yyyy-MM-dd}-%i.log.gz</fileNamePattern>
+            <maxFileSize>20MB</maxFileSize>
+            <maxHistory>14</maxHistory>
+            <totalSizeCap>500MB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+    <logger name="io.netty" level="WARN"/>
+    <logger name="org.jline" level="WARN"/>
+    <root level="INFO">
+        <appender-ref ref="terminal"/>
+        <appender-ref ref="file"/>
+    </root>
+</configuration>

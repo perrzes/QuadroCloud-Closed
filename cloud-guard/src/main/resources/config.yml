@@ -1,0 +1,36 @@
+entitiesPerChunk:
+  minecarts: 24
+  boats: 24
+  armorStands: 64
+  hanging: 128
+  projectiles: 96
+  experienceOrbs: 64
+  fallingBlocks: 128
+  primedTnt: 128
+  monsters: 96
+  animals: 128
+  villagers: 64
+
+perChunkPerSecond:
+  redstoneUpdates: 8000
+  pistonMoves: 300
+  dispenses: 300
+  explosions: 100
+
+players:
+  commandsPerSecond: 8
+  commandLength: 2048
+  tabCompletesPerSecond: 25
+  recipeClicksPerSecond: 20
+  projectilesPerSecond: 30
+  bookPages: 100
+  bookPageLength: 1024
+  bookBytes: 32768
+  signLineLength: 384
+  creativeItemBytes: 65536
+
+health:
+  stalledRegionWarnSeconds: 20
+  stalledRegionRestartSeconds: 120
+  restartAtMemoryPercent: 97
+  warnBelowRegionTps: 12

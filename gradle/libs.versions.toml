@@ -1,0 +1,40 @@
+[versions]
+guice = "7.0.0"
+netty = "4.2.22.Final"
+gson = "2.15.0"
+slf4j = "2.0.20"
+logback = "1.6.10"
+configurate = "4.2.0"
+nightconfig = "3.9.0"
+jline = "3.30.17"
+velocity = "4.4.1"
+folia = "26.3.build.31-stable"
+junit = "6.1.3"
+google-java-format = "2.0.0"
+shadow = "9.6.1"
+spotless = "8.12.0"
+
+[libraries]
+h2-mvstore = { module = "com.h2database:h2-mvstore", version = "2.3.232" }
+guice = { module = "com.google.inject:guice", version.ref = "guice" }
+guice-assistedinject = { module = "com.google.inject.extensions:guice-assistedinject", version.ref = "guice" }
+netty-bom = { module = "io.netty:netty-bom", version.ref = "netty" }
+netty-handler = { module = "io.netty:netty-handler" }
+netty-codec-haproxy = { module = "io.netty:netty-codec-haproxy" }
+netty-epoll = { module = "io.netty:netty-transport-native-epoll" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+configurate-yaml = { module = "org.spongepowered:configurate-yaml", version.ref = "configurate" }
+nightconfig-toml = { module = "com.electronwill.night-config:toml", version.ref = "nightconfig" }
+jline = { module = "org.jline:jline", version.ref = "jline" }
+velocity-api = { module = "com.velocitypowered:velocity-api", version.ref = "velocity" }
+folia-api = { module = "dev.folia:folia-api", version.ref = "folia" }
+netty-codec-http = { module = "io.netty:netty-codec-http" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+
+[plugins]
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }

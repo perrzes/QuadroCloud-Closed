@@ -1,0 +1,13 @@
+software: velocity
+memory: 512
+priority: 0
+maxPlayers: 500
+proxy:
+  onlineMode: true
+  motd: "<gradient:#FFB54D:#FF6200><bold>QuadroCloud"
+  port: 25577
+  bedrock: true
+  consoles: false
+scaling:
+  min: 1
+  max: 2

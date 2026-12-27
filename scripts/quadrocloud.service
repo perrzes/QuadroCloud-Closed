@@ -1,0 +1,17 @@
+[Unit]
+Description=QuadroCloud
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=minecraft
+WorkingDirectory=/opt/quadrocloud
+ExecStart=/usr/bin/java -Xms256M -Xmx512M -XX:+UseZGC --sun-misc-unsafe-memory-access=allow --enable-native-access=ALL-UNNAMED -jar /opt/quadrocloud/quadrocloud.jar
+Restart=on-failure
+KillMode=mixed
+TimeoutStopSec=180
+LimitNOFILE=65536
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
